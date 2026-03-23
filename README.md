@@ -92,4 +92,9 @@ ubuntu-server-5 : ok=6  changed=5  unreachable=0  failed=0
 
 ## Autor
 
-Tu Nombre — ITLA
+Jose Natera — ITLA
+
+
+## Fotos 
+
+
