@@ -97,4 +97,8 @@ Jose Natera — ITLA
 
 ## Fotos 
 
+<img width="1883" height="897" alt="Screenshot 2026-03-22 202525" src="https://github.com/user-attachments/assets/e05d9533-8c70-4fcf-9837-a82fbb180780" />
+<img width="1485" height="707" alt="Screenshot 2026-03-22 200051" src="https://github.com/user-attachments/assets/b9b42d56-2389-46cc-b482-9b5c111162e0" />
+<img width="1054" height="707" alt="Screenshot 2026-03-22 195450" src="https://github.com/user-attachments/assets/d4bc4b2e-798b-4773-adc4-4e8e86a35f03" />
+<img width="1031" height="334" alt="Screenshot 2026-03-22 195719" src="https://github.com/user-attachments/assets/3be4414b-e08f-4615-9e21-b3614dc72c1a" />
 
